@@ -1,0 +1,30 @@
+Start Gen
+Loaded Cobble_stone_block.png size 32x32
+  -> SetPixels success
+Loaded Dirt.png size 32x32
+  -> SetPixels success
+Loaded Grass_block_side.png size 32x32
+  -> SetPixels success
+Loaded Grass_block_top.png size 32x32
+  -> SetPixels success
+Loaded Sand.png size 32x32
+  -> SetPixels success
+Loaded Sandstone.png size 32x32
+  -> SetPixels success
+Loaded Water.png size 32x32
+  -> SetPixels success
+Loaded Stone.png size 32x32
+  -> SetPixels success
+Loaded Grass_block_bottom.png size 32x32
+  -> SetPixels success
+Loaded Deepstone.png size 32x32
+  -> SetPixels success
+Loaded Lava.png size 32x32
+  -> SetPixels success
+Loaded Wood_Trunk_Oak_Side.png size 32x32
+  -> SetPixels success
+Loaded Wood_Trunk_Oak_Top.png size 32x32
+  -> SetPixels success
+Loaded Plant_Oak_Leaves.png size 64x64
+  -> Resized and SetPixels success
+SUCCESS

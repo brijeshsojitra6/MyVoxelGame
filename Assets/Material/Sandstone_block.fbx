@@ -1,0 +1,398 @@
+; FBX 7.3.0 project file
+; Created by the Blockbench FBX Exporter
+; ----------------------------------------------------
+; 
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1003
+	FBXVersion: 7300
+	EncryptionType: 0
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 6
+		Day: 4
+		Hour: 13
+		Minute: 32
+		Second: 16
+		Millisecond: 610
+	}
+	Creator: "Blockbench 5.1.4"
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: ""
+			Subject: ""
+			Author: ""
+			Keywords: ""
+			Revision: ""
+			Comment: ""
+		}
+		Properties70:  {
+			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "Original", "Compound", "", ""
+			P: "Original|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "Original|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "Original|ApplicationVersion", "KString", "", "", "5.1.4"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|FileName", "KString", "", "", "/foobar.fbx"
+			P: "LastSaved", "Compound", "", ""
+			P: "LastSaved|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "LastSaved|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "LastSaved|ApplicationVersion", "KString", "", "", "5.1.4"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|ApplicationNativeFile", "KString", "", "", ""
+		}
+	}
+}
+FileId: "iVFoobar"
+CreationTime: "2026-06-04 08:02:16:610"
+Creator: "Made with Blockbench"
+GlobalSettings:  {
+	Version: 1000
+	Properties70:  {
+		P: "UpAxis", "int", "Integer", "",1
+		P: "UpAxisSign", "int", "Integer", "",1
+		P: "FrontAxis", "int", "Integer", "",2
+		P: "FrontAxisSign", "int", "Integer", "",1
+		P: "CoordAxis", "int", "Integer", "",0
+		P: "CoordAxisSign", "int", "Integer", "",1
+		P: "OriginalUpAxis", "int", "Integer", "",-1
+		P: "OriginalUpAxisSign", "int", "Integer", "",1
+		P: "UnitScaleFactor", "double", "Number", "",1
+		P: "OriginalUnitScaleFactor", "double", "Number", "",1
+		P: "AmbientColor", "ColorRGB", "Color", "",0,0,0
+		P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+		P: "TimeMode", "enum", "", "",0
+		P: "TimeSpanStart", "KTime", "Time", "",0
+		P: "TimeSpanStop", "KTime", "Time", "",46186158000
+		P: "CustomFrameRate", "double", "Number", "",24
+	}
+}
+
+; Documents Description
+;------------------------------------------------------------------
+
+Documents:  {
+	Count: 1
+	Document: 2094056997 {
+		Scene: "Scene"
+		Properties70:  {
+			P: "SourceObject", "object", "", ""
+			P: "ActiveAnimStackName", "KString", "", "", ""
+		}
+		RootNode: 0
+	}
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References: 
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 6
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+	ObjectType: "Model" {
+		Count: 1
+		PropertyTemplate: "FbxNode" {
+			Properties70:  {
+				P: "QuaternionInterpolate", "enum", "", "",0
+				P: "RotationOffset", "Vector3D", "Vector", "",0,0,0
+				P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingOffset", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationActive", "bool", "", "",0
+				P: "TranslationMin", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMax", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMinX", "bool", "", "",0
+				P: "TranslationMinY", "bool", "", "",0
+				P: "TranslationMinZ", "bool", "", "",0
+				P: "TranslationMaxX", "bool", "", "",0
+				P: "TranslationMaxY", "bool", "", "",0
+				P: "TranslationMaxZ", "bool", "", "",0
+				P: "RotationOrder", "enum", "", "",5
+				P: "RotationSpaceForLimitOnly", "bool", "", "",0
+				P: "RotationStiffnessX", "double", "Number", "",0
+				P: "RotationStiffnessY", "double", "Number", "",0
+				P: "RotationStiffnessZ", "double", "Number", "",0
+				P: "AxisLen", "double", "Number", "",10
+				P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+				P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+				P: "RotationActive", "bool", "", "",0
+				P: "RotationMin", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMax", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMinX", "bool", "", "",0
+				P: "RotationMinY", "bool", "", "",0
+				P: "RotationMinZ", "bool", "", "",0
+				P: "RotationMaxX", "bool", "", "",0
+				P: "RotationMaxY", "bool", "", "",0
+				P: "RotationMaxZ", "bool", "", "",0
+				P: "InheritType", "enum", "", "",0
+				P: "ScalingActive", "bool", "", "",0
+				P: "ScalingMin", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingMax", "Vector3D", "Vector", "",1,1,1
+				P: "ScalingMinX", "bool", "", "",0
+				P: "ScalingMinY", "bool", "", "",0
+				P: "ScalingMinZ", "bool", "", "",0
+				P: "ScalingMaxX", "bool", "", "",0
+				P: "ScalingMaxY", "bool", "", "",0
+				P: "ScalingMaxZ", "bool", "", "",0
+				P: "GeometricTranslation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricRotation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricScaling", "Vector3D", "Vector", "",1,1,1
+				P: "MinDampRangeX", "double", "Number", "",0
+				P: "MinDampRangeY", "double", "Number", "",0
+				P: "MinDampRangeZ", "double", "Number", "",0
+				P: "MaxDampRangeX", "double", "Number", "",0
+				P: "MaxDampRangeY", "double", "Number", "",0
+				P: "MaxDampRangeZ", "double", "Number", "",0
+				P: "MinDampStrengthX", "double", "Number", "",0
+				P: "MinDampStrengthY", "double", "Number", "",0
+				P: "MinDampStrengthZ", "double", "Number", "",0
+				P: "MaxDampStrengthX", "double", "Number", "",0
+				P: "MaxDampStrengthY", "double", "Number", "",0
+				P: "MaxDampStrengthZ", "double", "Number", "",0
+				P: "PreferedAngleX", "double", "Number", "",0
+				P: "PreferedAngleY", "double", "Number", "",0
+				P: "PreferedAngleZ", "double", "Number", "",0
+				P: "LookAtProperty", "object", "", ""
+				P: "UpVectorProperty", "object", "", ""
+				P: "Show", "bool", "", "",1
+				P: "NegativePercentShapeSupport", "bool", "", "",1
+				P: "DefaultAttributeIndex", "int", "Integer", "",-1
+				P: "Freeze", "bool", "", "",0
+				P: "LODBox", "bool", "", "",0
+				P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+				P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+				P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+				P: "Visibility", "Visibility", "", "A",1
+				P: "Visibility Inheritance", "Visibility Inheritance", "", "",1
+			}
+		}
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+		PropertyTemplate: "FbxMesh" {
+			Properties70:  {
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BBoxMin", "Vector3D", "Vector", "",0,0,0
+				P: "BBoxMax", "Vector3D", "Vector", "",0,0,0
+				P: "Primary Visibility", "bool", "", "",1
+				P: "Casts Shadows", "bool", "", "",1
+				P: "Receive Shadows", "bool", "", "",1
+			}
+		}
+	}
+	ObjectType: "Material" {
+		Count: 1
+		PropertyTemplate: "FbxSurfaceLambert" {
+			Properties70:  {
+				P: "ShadingModel", "KString", "", "", "Lambert"
+				P: "MultiLayer", "bool", "", "",0
+				P: "EmissiveColor", "Color", "", "A",0,0,0
+				P: "EmissiveFactor", "Number", "", "A",1
+				P: "AmbientColor", "Color", "", "A",0.2,0.2,0.2
+				P: "AmbientFactor", "Number", "", "A",1
+				P: "DiffuseColor", "Color", "", "A",0.8,0.8,0.8
+				P: "DiffuseFactor", "Number", "", "A",1
+				P: "Bump", "Vector3D", "Vector", "",0,0,0
+				P: "NormalMap", "Vector3D", "Vector", "",0,0,0
+				P: "BumpFactor", "double", "Number", "",1
+				P: "TransparentColor", "Color", "", "A",0,0,0
+				P: "TransparencyFactor", "Number", "", "A",0
+				P: "DisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "DisplacementFactor", "double", "Number", "",1
+				P: "VectorDisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "VectorDisplacementFactor", "double", "Number", "",1
+			}
+		}
+	}
+	ObjectType: "Texture" {
+		Count: 1
+		PropertyTemplate: "FbxFileTexture" {
+			Properties70:  {
+				P: "TextureTypeUse", "enum", "", "",0
+				P: "Texture alpha", "Number", "", "A",1
+				P: "CurrentMappingType", "enum", "", "",0
+				P: "WrapModeU", "enum", "", "",0
+				P: "WrapModeV", "enum", "", "",0
+				P: "UVSwap", "bool", "", "",0
+				P: "PremultiplyAlpha", "bool", "", "",1
+				P: "Translation", "Vector", "", "A",0,0,0
+				P: "Rotation", "Vector", "", "A",0,0,0
+				P: "Scaling", "Vector", "", "A",1,1,1
+				P: "TextureRotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TextureScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "CurrentTextureBlendMode", "enum", "", "",1
+				P: "UVSet", "KString", "", "", "default"
+				P: "UseMaterial", "bool", "", "",0
+				P: "UseMipMap", "bool", "", "",0
+			}
+		}
+	}
+	ObjectType: "Video" {
+		Count: 1
+		PropertyTemplate: "FbxVideo" {
+			Properties70:  {
+				P: "ImageSequence", "bool", "", "",0
+				P: "ImageSequenceOffset", "int", "Integer", "",0
+				P: "FrameRate", "double", "Number", "",0
+				P: "LastFrame", "int", "Integer", "",0
+				P: "Width", "int", "Integer", "",0
+				P: "Height", "int", "Integer", "",0
+				P: "Path", "KString", "XRefUrl", "", ""
+				P: "StartFrame", "int", "Integer", "",0
+				P: "StopFrame", "int", "Integer", "",0
+				P: "PlaySpeed", "double", "Number", "",0
+				P: "Offset", "KTime", "Time", "",0
+				P: "InterlaceMode", "enum", "", "",0
+				P: "FreeRunning", "bool", "", "",0
+				P: "Loop", "bool", "", "",0
+				P: "AccessMode", "enum", "", "",0
+			}
+		}
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Model: 75479902, "Model::mesh", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+			P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+			P: "RotationOrder", "enum", "", "",5
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+		}
+		Shading: Y
+		Culling: "CullingOff"
+	}
+	Geometry: 78179070, "Geometry::mesh", "Mesh" {
+		Vertices: *24 {
+			a: 100,200,100,100,200,-100,100,0,100,100,0,-100,-100,200,100,-100,200,-100,-100,0,100,-100,0,-100
+		}
+		PolygonVertexIndex: *24 {
+			a: 1,0,2,-4,6,4,5,-8,4,0,1,-6,3,2,6,-8,2,0,4,-7,5,1,3,-8
+		}
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygon"
+			ReferenceInformationType: "Direct"
+			Normals: *18 {
+				a: 1,0,0,-1,0,0,0,1,0,0,-1,0,0,0,1,0,0,-1
+			}
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			UV: *48 {
+				a: 1,1,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,1,1,0,1,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,1,0,1,0,0,1,0
+			}
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: *1 {
+				a: 0
+			}
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+	}
+	Material: 76659014, "Material::Sandstone.png", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0.2,0.2,0.2
+			P: "Diffuse", "Vector3D", "Vector", "",0.8,0.8,0.8
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Texture: 79669947, "Texture::Sandstone.png", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::Sandstone.png"
+		Media: "Video::Sandstone.png"
+		FileName: "C:\Users\brije\Downloads\Texture\Sandstone.png"
+		RelativeFilename: "Sandstone.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Video: 73675179, "Video::Sandstone.png", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "C:\Users\brije\Downloads\Texture\Sandstone.png"
+		}
+		UseMipMap: 0
+		Filename: "C:\Users\brije\Downloads\Texture\Sandstone.png"
+		RelativeFilename: "Sandstone.png"
+		Content: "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"
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+
+	;Model::mesh, Model::RootNode
+	C: "OO",75479902,0
+
+	;Geometry::mesh, Model::mesh
+	C: "OO",78179070,75479902
+
+	;Material::Sandstone.png, Model::mesh
+	C: "OO",76659014,75479902
+
+	;Texture::Sandstone.png, Material::Sandstone.png
+	C: "OP",79669947,76659014, "DiffuseColor"
+
+	;Video::Sandstone.png, Texture::Sandstone.png
+	C: "OO",73675179,79669947
+}
+
+; Takes section
+;------------------------------------------------------------------
+
+Takes:  {
+	Current: ""
+}

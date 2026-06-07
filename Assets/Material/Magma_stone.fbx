@@ -1,0 +1,440 @@
+; FBX 7.3.0 project file
+; Created by the Blockbench FBX Exporter
+; ----------------------------------------------------
+; 
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1003
+	FBXVersion: 7300
+	EncryptionType: 0
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 6
+		Day: 5
+		Hour: 16
+		Minute: 2
+		Second: 46
+		Millisecond: 423
+	}
+	Creator: "Blockbench 5.1.4"
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: ""
+			Subject: ""
+			Author: ""
+			Keywords: ""
+			Revision: ""
+			Comment: ""
+		}
+		Properties70:  {
+			P: "DocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "SrcDocumentUrl", "KString", "Url", "", "C:\Users\Blockbench\foobar.fbx"
+			P: "Original", "Compound", "", ""
+			P: "Original|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "Original|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "Original|ApplicationVersion", "KString", "", "", "5.1.4"
+			P: "Original|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|FileName", "KString", "", "", "/foobar.fbx"
+			P: "LastSaved", "Compound", "", ""
+			P: "LastSaved|ApplicationVendor", "KString", "", "", "Blockbench"
+			P: "LastSaved|ApplicationName", "KString", "", "", "Blockbench FBX Exporter"
+			P: "LastSaved|ApplicationVersion", "KString", "", "", "5.1.4"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", "01/01/1970 00:00:00.000"
+			P: "Original|ApplicationNativeFile", "KString", "", "", ""
+		}
+	}
+}
+FileId: "iVFoobar"
+CreationTime: "2026-06-05 10:32:46:423"
+Creator: "Made with Blockbench"
+GlobalSettings:  {
+	Version: 1000
+	Properties70:  {
+		P: "UpAxis", "int", "Integer", "",1
+		P: "UpAxisSign", "int", "Integer", "",1
+		P: "FrontAxis", "int", "Integer", "",2
+		P: "FrontAxisSign", "int", "Integer", "",1
+		P: "CoordAxis", "int", "Integer", "",0
+		P: "CoordAxisSign", "int", "Integer", "",1
+		P: "OriginalUpAxis", "int", "Integer", "",-1
+		P: "OriginalUpAxisSign", "int", "Integer", "",1
+		P: "UnitScaleFactor", "double", "Number", "",1
+		P: "OriginalUnitScaleFactor", "double", "Number", "",1
+		P: "AmbientColor", "ColorRGB", "Color", "",0,0,0
+		P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+		P: "TimeMode", "enum", "", "",0
+		P: "TimeSpanStart", "KTime", "Time", "",0
+		P: "TimeSpanStop", "KTime", "Time", "",46186158000
+		P: "CustomFrameRate", "double", "Number", "",24
+	}
+}
+
+; Documents Description
+;------------------------------------------------------------------
+
+Documents:  {
+	Count: 1
+	Document: 774384598 {
+		Scene: "Scene"
+		Properties70:  {
+			P: "SourceObject", "object", "", ""
+			P: "ActiveAnimStackName", "KString", "", "", ""
+		}
+		RootNode: 0
+	}
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References: 
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 9
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+	ObjectType: "Model" {
+		Count: 1
+		PropertyTemplate: "FbxNode" {
+			Properties70:  {
+				P: "QuaternionInterpolate", "enum", "", "",0
+				P: "RotationOffset", "Vector3D", "Vector", "",0,0,0
+				P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingOffset", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationActive", "bool", "", "",0
+				P: "TranslationMin", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMax", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMinX", "bool", "", "",0
+				P: "TranslationMinY", "bool", "", "",0
+				P: "TranslationMinZ", "bool", "", "",0
+				P: "TranslationMaxX", "bool", "", "",0
+				P: "TranslationMaxY", "bool", "", "",0
+				P: "TranslationMaxZ", "bool", "", "",0
+				P: "RotationOrder", "enum", "", "",5
+				P: "RotationSpaceForLimitOnly", "bool", "", "",0
+				P: "RotationStiffnessX", "double", "Number", "",0
+				P: "RotationStiffnessY", "double", "Number", "",0
+				P: "RotationStiffnessZ", "double", "Number", "",0
+				P: "AxisLen", "double", "Number", "",10
+				P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+				P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+				P: "RotationActive", "bool", "", "",0
+				P: "RotationMin", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMax", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMinX", "bool", "", "",0
+				P: "RotationMinY", "bool", "", "",0
+				P: "RotationMinZ", "bool", "", "",0
+				P: "RotationMaxX", "bool", "", "",0
+				P: "RotationMaxY", "bool", "", "",0
+				P: "RotationMaxZ", "bool", "", "",0
+				P: "InheritType", "enum", "", "",0
+				P: "ScalingActive", "bool", "", "",0
+				P: "ScalingMin", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingMax", "Vector3D", "Vector", "",1,1,1
+				P: "ScalingMinX", "bool", "", "",0
+				P: "ScalingMinY", "bool", "", "",0
+				P: "ScalingMinZ", "bool", "", "",0
+				P: "ScalingMaxX", "bool", "", "",0
+				P: "ScalingMaxY", "bool", "", "",0
+				P: "ScalingMaxZ", "bool", "", "",0
+				P: "GeometricTranslation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricRotation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricScaling", "Vector3D", "Vector", "",1,1,1
+				P: "MinDampRangeX", "double", "Number", "",0
+				P: "MinDampRangeY", "double", "Number", "",0
+				P: "MinDampRangeZ", "double", "Number", "",0
+				P: "MaxDampRangeX", "double", "Number", "",0
+				P: "MaxDampRangeY", "double", "Number", "",0
+				P: "MaxDampRangeZ", "double", "Number", "",0
+				P: "MinDampStrengthX", "double", "Number", "",0
+				P: "MinDampStrengthY", "double", "Number", "",0
+				P: "MinDampStrengthZ", "double", "Number", "",0
+				P: "MaxDampStrengthX", "double", "Number", "",0
+				P: "MaxDampStrengthY", "double", "Number", "",0
+				P: "MaxDampStrengthZ", "double", "Number", "",0
+				P: "PreferedAngleX", "double", "Number", "",0
+				P: "PreferedAngleY", "double", "Number", "",0
+				P: "PreferedAngleZ", "double", "Number", "",0
+				P: "LookAtProperty", "object", "", ""
+				P: "UpVectorProperty", "object", "", ""
+				P: "Show", "bool", "", "",1
+				P: "NegativePercentShapeSupport", "bool", "", "",1
+				P: "DefaultAttributeIndex", "int", "Integer", "",-1
+				P: "Freeze", "bool", "", "",0
+				P: "LODBox", "bool", "", "",0
+				P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+				P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+				P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+				P: "Visibility", "Visibility", "", "A",1
+				P: "Visibility Inheritance", "Visibility Inheritance", "", "",1
+			}
+		}
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+		PropertyTemplate: "FbxMesh" {
+			Properties70:  {
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BBoxMin", "Vector3D", "Vector", "",0,0,0
+				P: "BBoxMax", "Vector3D", "Vector", "",0,0,0
+				P: "Primary Visibility", "bool", "", "",1
+				P: "Casts Shadows", "bool", "", "",1
+				P: "Receive Shadows", "bool", "", "",1
+			}
+		}
+	}
+	ObjectType: "Material" {
+		Count: 2
+		PropertyTemplate: "FbxSurfaceLambert" {
+			Properties70:  {
+				P: "ShadingModel", "KString", "", "", "Lambert"
+				P: "MultiLayer", "bool", "", "",0
+				P: "EmissiveColor", "Color", "", "A",0,0,0
+				P: "EmissiveFactor", "Number", "", "A",1
+				P: "AmbientColor", "Color", "", "A",0.2,0.2,0.2
+				P: "AmbientFactor", "Number", "", "A",1
+				P: "DiffuseColor", "Color", "", "A",0.8,0.8,0.8
+				P: "DiffuseFactor", "Number", "", "A",1
+				P: "Bump", "Vector3D", "Vector", "",0,0,0
+				P: "NormalMap", "Vector3D", "Vector", "",0,0,0
+				P: "BumpFactor", "double", "Number", "",1
+				P: "TransparentColor", "Color", "", "A",0,0,0
+				P: "TransparencyFactor", "Number", "", "A",0
+				P: "DisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "DisplacementFactor", "double", "Number", "",1
+				P: "VectorDisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "VectorDisplacementFactor", "double", "Number", "",1
+			}
+		}
+	}
+	ObjectType: "Texture" {
+		Count: 2
+		PropertyTemplate: "FbxFileTexture" {
+			Properties70:  {
+				P: "TextureTypeUse", "enum", "", "",0
+				P: "Texture alpha", "Number", "", "A",1
+				P: "CurrentMappingType", "enum", "", "",0
+				P: "WrapModeU", "enum", "", "",0
+				P: "WrapModeV", "enum", "", "",0
+				P: "UVSwap", "bool", "", "",0
+				P: "PremultiplyAlpha", "bool", "", "",1
+				P: "Translation", "Vector", "", "A",0,0,0
+				P: "Rotation", "Vector", "", "A",0,0,0
+				P: "Scaling", "Vector", "", "A",1,1,1
+				P: "TextureRotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TextureScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "CurrentTextureBlendMode", "enum", "", "",1
+				P: "UVSet", "KString", "", "", "default"
+				P: "UseMaterial", "bool", "", "",0
+				P: "UseMipMap", "bool", "", "",0
+			}
+		}
+	}
+	ObjectType: "Video" {
+		Count: 2
+		PropertyTemplate: "FbxVideo" {
+			Properties70:  {
+				P: "ImageSequence", "bool", "", "",0
+				P: "ImageSequenceOffset", "int", "Integer", "",0
+				P: "FrameRate", "double", "Number", "",0
+				P: "LastFrame", "int", "Integer", "",0
+				P: "Width", "int", "Integer", "",0
+				P: "Height", "int", "Integer", "",0
+				P: "Path", "KString", "XRefUrl", "", ""
+				P: "StartFrame", "int", "Integer", "",0
+				P: "StopFrame", "int", "Integer", "",0
+				P: "PlaySpeed", "double", "Number", "",0
+				P: "Offset", "KTime", "Time", "",0
+				P: "InterlaceMode", "enum", "", "",0
+				P: "FreeRunning", "bool", "", "",0
+				P: "Loop", "bool", "", "",0
+				P: "AccessMode", "enum", "", "",0
+			}
+		}
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Model: 77345006, "Model::mesh", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+			P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+			P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+			P: "RotationOrder", "enum", "", "",5
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+		}
+		Shading: Y
+		Culling: "CullingOff"
+	}
+	Geometry: 75707317, "Geometry::mesh", "Mesh" {
+		Vertices: *24 {
+			a: 100,200,100,100,200,-100,100,0,100,100,0,-100,-100,200,100,-100,200,-100,-100,0,100,-100,0,-100
+		}
+		PolygonVertexIndex: *24 {
+			a: 1,0,2,-4,6,4,5,-8,4,0,1,-6,3,2,6,-8,2,0,4,-7,5,1,3,-8
+		}
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygon"
+			ReferenceInformationType: "Direct"
+			Normals: *18 {
+				a: 1,0,0,-1,0,0,0,1,0,0,-1,0,0,0,1,0,0,-1
+			}
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			UV: *48 {
+				a: 1,1,0,1,0,0,1,0,1,0,1,1,0,1,0,0,0,0,1,0,1,1,0,1,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,1,0,1,0,0,1,0
+			}
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: ""
+			MappingInformationType: "ByPolygon"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: *6 {
+				a: 0,0,1,1,0,0
+			}
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+	}
+	Material: 73911700, "Material::Magma_stone_Cracks_Side.png", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0.2,0.2,0.2
+			P: "Diffuse", "Vector3D", "Vector", "",0.8,0.8,0.8
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Texture: 70170612, "Texture::Magma_stone_Cracks_Side.png", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::Magma_stone_Cracks_Side.png"
+		Media: "Video::Magma_stone_Cracks_Side.png"
+		FileName: "C:\Users\brije\Downloads\Texture\rock\Magma_stone_Cracks_Side.png"
+		RelativeFilename: "Magma_stone_Cracks_Side.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Video: 76349975, "Video::Magma_stone_Cracks_Side.png", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "C:\Users\brije\Downloads\Texture\rock\Magma_stone_Cracks_Side.png"
+		}
+		UseMipMap: 0
+		Filename: "C:\Users\brije\Downloads\Texture\rock\Magma_stone_Cracks_Side.png"
+		RelativeFilename: "Magma_stone_Cracks_Side.png"
+		Content: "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"
+	}
+	Material: 77545789, "Material::Magma_stone_top.png", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0.2,0.2,0.2
+			P: "Diffuse", "Vector3D", "Vector", "",0.8,0.8,0.8
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Texture: 74549221, "Texture::Magma_stone_top.png", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::Magma_stone_top.png"
+		Media: "Video::Magma_stone_top.png"
+		FileName: "C:\Users\brije\Downloads\Texture\rock\Magma_stone_top.png"
+		RelativeFilename: "Magma_stone_top.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Video: 73253555, "Video::Magma_stone_top.png", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "C:\Users\brije\Downloads\Texture\rock\Magma_stone_top.png"
+		}
+		UseMipMap: 0
+		Filename: "C:\Users\brije\Downloads\Texture\rock\Magma_stone_top.png"
+		RelativeFilename: "Magma_stone_top.png"
+		Content: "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"
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+
+	;Model::mesh, Model::RootNode
+	C: "OO",77345006,0
+
+	;Geometry::mesh, Model::mesh
+	C: "OO",75707317,77345006
+
+	;Material::Magma_stone_Cracks_Side.png, Model::mesh
+	C: "OO",73911700,77345006
+
+	;Material::Magma_stone_top.png, Model::mesh
+	C: "OO",77545789,77345006
+
+	;Texture::Magma_stone_Cracks_Side.png, Material::Magma_stone_Cracks_Side.png
+	C: "OP",70170612,73911700, "DiffuseColor"
+
+	;Video::Magma_stone_Cracks_Side.png, Texture::Magma_stone_Cracks_Side.png
+	C: "OO",76349975,70170612
+
+	;Texture::Magma_stone_top.png, Material::Magma_stone_top.png
+	C: "OP",74549221,77545789, "DiffuseColor"
+
+	;Video::Magma_stone_top.png, Texture::Magma_stone_top.png
+	C: "OO",73253555,74549221
+}
+
+; Takes section
+;------------------------------------------------------------------
+
+Takes:  {
+	Current: ""
+}
